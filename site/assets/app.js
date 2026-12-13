@@ -104,9 +104,9 @@
     if (links.shutterstock) box.appendChild(make("a", { "class": "btn btn-primary", href: links.shutterstock, target: "_blank", rel: "noopener" }, "License on Shutterstock"));
     if (links.adobe) box.appendChild(make("a", { "class": "btn", href: links.adobe, target: "_blank", rel: "noopener" }, "License on Adobe Stock"));
   }
-  // "Order a version like this": close the preview and start the order form with this clip filled in.
+  // "Free sample in your colours": close the preview and start the order form with this clip filled in.
   function orderButton(box, c) {
-    var b = make("a", { "class": "btn", href: "#contact" }, "Order a version like this");
+    var b = make("a", { "class": "btn", href: "#contact" }, "Free sample in your colours");
     b.addEventListener("click", function () {
       var ref = document.getElementById("reference");
       var need = document.getElementById("need");
@@ -141,7 +141,7 @@
   var offers = [];
   if (links.shutterstock) offers.push(["Shutterstock", "Browse and license the Lumaform portfolio.", links.shutterstock]);
   if (links.adobe) offers.push(["Adobe Stock", "License the same clips on Adobe Stock.", links.adobe]);
-  offers.push(["Custom videos", "A loop in your brand colours, a brand pack, or a moving background for your website.", "#custom"]);
+  offers.push(["Custom videos", "A free sample in your brand colours first, then custom loops from $39.", "#custom"]);
   offers.forEach(function (o) {
     var external = o[2].charAt(0) !== "#";
     var a = make("a", external ? { "class": "lcard", href: o[2], target: "_blank", rel: "noopener" } : { "class": "lcard", href: o[2] });
