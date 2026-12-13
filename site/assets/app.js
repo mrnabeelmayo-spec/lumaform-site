@@ -141,7 +141,7 @@
   var offers = [];
   if (links.shutterstock) offers.push(["Shutterstock", "Browse and license the Lumaform portfolio.", links.shutterstock]);
   if (links.adobe) offers.push(["Adobe Stock", "License the same clips on Adobe Stock.", links.adobe]);
-  offers.push(["Custom videos", "A free sample in your brand colours first, then custom loops from $39.", "#custom"]);
+  offers.push(["Custom videos", "Up to 3 free videos in your brand colours first, then custom loops from $39.", "#custom"]);
   offers.forEach(function (o) {
     var external = o[2].charAt(0) !== "#";
     var a = make("a", external ? { "class": "lcard", href: o[2], target: "_blank", rel: "noopener" } : { "class": "lcard", href: o[2] });
