@@ -101,8 +101,7 @@
   var vv = document.getElementById("viewer-video");
   function licenseButtons(box) {
     box.innerHTML = "";
-    if (links.shutterstock) box.appendChild(make("a", { "class": "btn btn-primary", href: links.shutterstock, target: "_blank", rel: "noopener" }, "License on Shutterstock"));
-    if (links.adobe) box.appendChild(make("a", { "class": "btn", href: links.adobe, target: "_blank", rel: "noopener" }, "License on Adobe Stock"));
+    if (links.adobe) box.appendChild(make("a", { "class": "btn btn-primary", href: links.adobe, target: "_blank", rel: "noopener" }, "License on Adobe Stock"));
   }
   // "Free sample in your colours": close the preview and start the order form with this clip filled in.
   function orderButton(box, c) {
@@ -139,8 +138,7 @@
   // License and contact
   var lic = document.getElementById("license-cards");
   var offers = [];
-  if (links.shutterstock) offers.push(["Shutterstock", "Browse and license the Lumaform portfolio.", links.shutterstock]);
-  if (links.adobe) offers.push(["Adobe Stock", "License the same clips on Adobe Stock.", links.adobe]);
+  if (links.adobe) offers.push(["Adobe Stock", "Browse and license the Lumaform portfolio in 4K.", links.adobe]);
   offers.push(["Custom videos", "Up to 3 free videos in your brand colours first, then custom loops from $39.", "#custom"]);
   offers.forEach(function (o) {
     var external = o[2].charAt(0) !== "#";
