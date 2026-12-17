@@ -25,7 +25,7 @@ window.LUMAFORM = {
     ["al-165", "White Smoke Drift", "Soft white smoke and fog wisps drift slowly and change shape. On black.", "ov", true],
     ["al-164", "Blue Gold Glitter Rain", "Blue and gold glitter falls slowly on dark navy, with twinkling star sparkles and soft bokeh.", "bg ce ov", true],
     ["al-163", "Nebula Cliffs Flight", "A slow flight into a glowing blue nebula above dark dust cliffs with golden lit edges.", "bg", false],
-    ["al-162", "Rotate Your Phone (Vertical)", "A vertical clip of a white line-drawn smartphone turning from portrait to landscape, with circling arrows.", "te el", false],
+    ["al-162", "Rotate Your Phone (vertical)", "Native vertical: a white line-drawn smartphone turns from portrait to landscape, with circling arrows.", "te el", false, "v"],
     ["al-161", "Deep Space Flight", "A slow flight through deep space: crisp stars glide toward the camera past a faint galaxy band.", "bg", true],
     ["al-160", "Heartbeat Monitor", "A bright green heartbeat trace sweeps left to right with a fading tail. On black.", "te ov", true],
     ["al-159", "Spirograph Rosette", "Nested gold and ivory spirograph curves turn slowly, with points of light tracing the lines. On black.", "bg el", true],
